@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結するラーメン占いアプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/fortune-ramen/
+
+## ライセンス
+
+[MIT License](LICENSE)
